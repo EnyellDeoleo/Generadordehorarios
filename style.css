@@ -1,0 +1,43 @@
+body{margin:0;font-family:Arial, sans-serif;background:#feffff;color:#111}
+
+header{background:rgb(172, 135, 17);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 1px 4px rgba(0,0,0,0.08);position:sticky;top:0;z-index:10}
+
+  nav a{margin-left:16px;text-decoration:none;color:#2563eb;font-weight:600}
+.page{display:none;padding:20px;max-width:1200px;margin:auto}
+.active{display:block}
+h1,h2{margin-top:0}
+.btn{background:#2563eb;color:rgb(255, 255, 255);padding:8px 12px;border-radius:8px;border:0;cursor:pointer}
+input,select{padding:6px;border:1px solid #d42d2d;border-radius:6px}
+.schedule-container{overflow:auto;background:white;padding:12px;border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #000;text-align:center;min-width:100px;height:50px}
+.controls{margin-bottom:12px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+label{font-size:14px}
+.dark{background:#111;color:#eee}
+.dark header{background:#222;color:#eee}
+.dark .schedule-container{background:#333}
+.dark table th,.dark table td{border:1px solid #eee}
+footer{text-align:center;margin-top:20px;color:#666;font-size:14px}
+.hidden{display:none}
+.auth, .prefs {margin-bottom:20px;background:rgb(38, 166, 216);padding:15px;border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+#contacto a{color:#2563eb;text-decoration:none;margin:0 5px;}
+
+.portada-card img{ 
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
+}
+.portada-card button {
+  margin: 1rem;
+  padding:  1rem;
+  background-color: #000;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.portada-card button:hover {
+ background-color: #180472;  
+}

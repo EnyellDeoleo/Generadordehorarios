@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Generador de Horarios Dinámico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Generador de Horarios</h1>
+    <nav>
+      <a href="#" data-page="portada">Portada</a>
+      <a href="#" data-page="contacto">Contacto</a>
+      <a href="#" data-page="como">Cómo usar</a>
+      <a href="#" data-page="generador">Generador</a>
+    </nav>
+    <button id="toggleMode" class="btn">🌙 Modo nocturno</button>
+  </header>
+
+  <!-- Portada -->
+   <section id="Portada"> 
+    <div class="portada-grind">
+      <div class="portada-card">
+    <div id="portada" class="page active">
+      <h2>Portada</h2>
+    <p>Bienvenido al generador de horarios universitarios. Regístrate, selecciona tu carrera y turno, y genera tu horario personalizado.</p>
+    <img src="2.png" alt="Tipo 1">
+    <button>Generador mas...</button>
+    <img src="1.png" alt="Tipo 2">
+    <button>Generador mas...</button>
+    <img src="horario (5).png" alt="Tipo 3">
+    <button>Generador mas...</button>
+    </div>
+    </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- Contacto -->
+  <div id="contacto" class="page">
+    <h2>Contacto</h2>
+    <p>Puedes contactarnos en: <strong>Generadordehorarios.com.edu</strong></p>
+   
+<p>Somos una plataforma digital educativa creada para ayudar a los estudiantes universitarios a organizar sus clases y horarios de manera práctica, moderna y gratuita.</p>
+<p>Si tienes dudas, sugerencias o deseas colaborar con nosotros, puedes contactarnos a través de los siguientes medios:</p>
+ <p>
+      <a href="mailto:Generadordehorarios.com.edu">📧 Correo</a> |
+      <a href="https://wa.me/18298068399" target="_blank">💬 WhatsApp: 829-806-8399</a>
+    </p>
+  </div>
+
+  <!-- Cómo usar -->
+  <div id="como" class="page">
+    <h2>Cómo usar</h2>
+<p>Para comenzar, crea una cuenta e inicia sesión en la plataforma. Una vez dentro, completa el formulario con tus preferencias: selecciona tu carrera, turno de estudio y especifica si trabajas o no.</p>
+<p>Después de guardar tus datos, podrás generar tu propio horario, personalizarlo con distintos estilos, añadir materias o actividades, y descargarlo como imagen o PDF.</p>
+<p>Además, puedes navegar por las demás secciones fuera del generador, donde encontrarás información útil sobre el proyecto, nuestra misión y cómo contactarnos. Todo está diseñado para que tu experiencia sea sencilla, práctica y completa.</p>
+  </div>
+
+
+  <!-- Generador -->
+  <div id="generador" class="page">
+    <h2>Generador de Horarios</h2>
+
+    <!-- Área de autenticación -->
+    <div id="authArea" class="auth">
+      <h3>Iniciar sesión o registrarse</h3>
+      <div>
+        <input id="loginUser" placeholder="Usuario o correo">
+        <input id="loginPass" placeholder="Contraseña" type="password">
+        <button id="btnLogin" class="btn">Iniciar sesión</button>
+      </div>
+      <hr>
+      <div>
+        <input id="regUser" placeholder="Nuevo usuario">
+        <input id="regEmail" placeholder="Correo electrónico">
+        <input id="regPass" placeholder="Contraseña" type="password">
+        <button id="btnRegister" class="btn">Crear cuenta</button>
+      </div>
+    </div>
+
+    <!-- Preferencias -->
+    <div id="prefsArea" class="prefs hidden">
+      <h3>Preferencias del estudiante</h3>
+      <p id="welcomeMsg"></p>
+      <label>¿Trabajas?
+        <select id="worksSelect">
+          <option value="no">No</option>
+          <option value="si">Sí</option>
+        </select>
+      </label>
+      <label>Turno:
+        <select id="shiftSelect">
+          <option value="mañana">Mañana</option>
+          <option value="tarde">Tarde</option>
+        </select>
+      </label>
+      <label>Carrera:
+        <select id="careerSelect">
+          <option>Psicología General</option>
+          <option>Derecho</option>
+          <option>Comunicación Social</option>
+          <option>Lenguas Modernas mención Turismo</option>
+          <option>Administración de Empresas</option>
+          <option>Contabilidad Empresarial</option>
+          <option>Mercadeo</option>
+          <option>Administración Turística y Hotelera</option>
+          <option>Educación Inicial</option>
+          <option>Educación Básica</option>
+          <option>Educación Media mención Matemática</option>
+          <option>Educación Media mención Lengua Española</option>
+          <option>Educación Media mención Ciencias Sociales</option>
+          <option>Tecnología Educativa</option>
+          <option>Informática Gerencial</option>
+          <option>Ingeniería de Software</option>
+          <option>Enfermería</option>
+        </select>
+      </label>
+      <label>Filas: <input type="number" id="rows" value="6" min="2"></label>
+      <label>Fuente: 
+        <select id="fontSelect"><option>Arial</option><option>Verdana</option><option>Georgia</option><option>Comic Sans MS</option></select>
+      </label>
+      <label>Tamaño: <input type="number" id="fontSize" value="16" min="10"></label>
+      <label>Imagen de fondo: <input type="file" id="bgImage" accept="image/*"></label>
+      <button id="applyPrefs" class="btn">Guardar preferencias</button>
+      <button id="logoutBtn" class="btn" style="background:#e11d48">Cerrar sesión</button>
+    </div>
+
+    <!-- Tabla -->
+    <div id="tableArea" class="hidden">
+      <div class="controls">
+        <button class="btn" id="generate">Generar horario</button>
+        <button class="btn" id="saveSchedule">💾 Guardar</button>
+        <button class="btn" id="exportPNG">🖼️ Exportar imagen</button>
+        <button class="btn" id="exportPDF">📄 Exportar PDF</button>
+      </div>
+      <div class="schedule-container" id="scheduleWrap">
+        <table id="scheduleTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <footer>&copy; 2025 Generador de Horarios — Generadordehorarios.com.edu</footer>
+
+  <!-- Librerías externas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
